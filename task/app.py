@@ -55,7 +55,7 @@ def main():
     load_context = input("\nLoad context to VectorDB (y/n)? > ").strip()
     if load_context.lower().strip() in ['y', 'yes']:
         text_processor.process_text_file(
-            file_name='embeddings/microwave_manual.txt',
+            file_name='task/embeddings/microwave_manual.txt',
             chunk_size=400,
             overlap=40,
             dimensions=384
